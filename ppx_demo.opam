@@ -17,7 +17,7 @@ depends: [
   "expect_test_helpers_core" {>= "v0.18~" & < "v0.19~"}
   "ppx_here" {>= "v0.18~" & < "v0.19~"}
   "ppx_jane" {>= "v0.18~" & < "v0.19~"}
-  "ppx_module_timer" {>= "v0.18~" & < "v0.19~"}
+  "ppx_module_timer_helpers" {>= "v0.18~" & < "v0.19~"}
   "ppxlib_jane" {>= "v0.18~" & < "v0.19~"}
   "re2" {>= "v0.18~" & < "v0.19~"}
   "dune" {>= "3.17.0"}
